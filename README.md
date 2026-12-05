@@ -101,9 +101,9 @@ Forks of upstream open-source projects (some archived upstream) that I maintain 
 - **Self-Hosted Object Storage (on Kubernetes):**
   - **[`minio`](https://github.com/lgcorzo/minio), [`operator`](https://github.com/lgcorzo/operator), [`mc`](https://github.com/lgcorzo/mc), [`kes`](https://github.com/lgcorzo/kes), [`directpv`](https://github.com/lgcorzo/directpv):** Self-hosted S3-compatible storage stack on bare-metal Kubernetes, removing the dependency on external cloud storage for datasets, models, and build artifacts.
 - **Hardware SIMD Primitives (AVX-512 & ARM64 Assembly):**
-  - **[`sha256-simd`](https://github.com/lgcorzo/sha256-simd):** Up to 8x accelerated cryptographic hashing (>3 GB/s per core).
-  - **[`highwayhash`](https://github.com/lgcorzo/highwayhash):** Native assembly hashing exceeding 10 GB/s per core.
-  - **[`simdjson-go`](https://github.com/lgcorzo/simdjson-go):** Multi-gigabit JSON stream parsing for pipeline telemetry.
+  - **[`sha256-simd`](https://github.com/lgcorzo/sha256-simd):** Maintained fork of `minio/sha256-simd` (upstream benchmarks report up to 8x SHA-256 acceleration on AVX-512/ARM64).
+  - **[`highwayhash`](https://github.com/lgcorzo/highwayhash):** Maintained fork of `minio/highwayhash` (upstream benchmarks report >10 GB/s per core).
+  - **[`simdjson-go`](https://github.com/lgcorzo/simdjson-go):** Maintained fork of `minio/simdjson-go` (upstream SIMD JSON parser).
 
 ---
 

@@ -43,7 +43,7 @@ The architecture demonstrates how a Kubernetes-native control plane orchestrates
 │  │ 🔒 PROTECTED CORE FACTORY PLANE (mTLS, per-identity policies, audit logs)                        │  │
 │  │                                                                                                  │  │
 │  │  • Dark Gravity Orchestrator (rust_CACD_autonomous_factory - Hatchet DAG, W3C-VC NHI Tokens)    │  │
-│  │  • Jules Remediation Daemon (FluxCD alert webhooks, MLflow run tracking)                         │  │
+│  │  • Aethelgard Remediation Daemon (FluxCD alert webhooks, MLflow run tracking)                         │  │
 │  │  • Enterprise LLM Gateway (LiteLLM hardened router, Antigravity streaming proxy)                │  │
 │  │  • Self-hosted Object Storage (MinIO, Operator, KES, DirectPV)                                  │  │
 │  └───────────────────────────────────┬──────────────────────────────────────────────────────────────┘  │

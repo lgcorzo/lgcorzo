@@ -1,4 +1,4 @@
-# Dr. Luis Galo Corzo (`@lgcorzo`)
+# Dr. LG Corzo (`@lgcorzo`)
 
 <div align="center">
 

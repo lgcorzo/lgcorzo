@@ -1,6 +1,6 @@
 # For Recruiters & Technical Reviewers (`checked 2026-12-05`)
 
-> **2-Minute Summary:** Independent systems & AI infrastructure engineering by @lgcorzo. Full portal: [lgcorzo.github.io/for-recruiters.html](https://lgcorzo.github.io/for-recruiters.html).
+> **2-Minute Summary:** Independent systems & AI infrastructure engineering by @lgcorzo. Full portal: [lgcorzo.github.io/start-here](https://lgcorzo.github.io/start-here).
 
 ## Role & Core Stack
 - **Focus:** Rust systems programming, Kubernetes platform engineering, MLOps/LLMOps, and supply-chain security.

@@ -17,7 +17,7 @@ Dark Gravity is a Kubernetes-native **Autonomous Software Factory (CA/CD)** buil
 
 ## How This Repo Fits
 - **Repository**: `lgcorzo` (`public_portal`)
-- **Role**: GitHub Profile entry point connecting reviewers and automated agents to the Dark Gravity portal, auditor pack, and ecosystem topology (`64` public repositories = `22` original + `42` maintained forks).
+- **Role**: GitHub Profile entry point connecting reviewers and automated agents to the Dark Gravity portal, auditor pack, and ecosystem topology (`63` public repositories = `61` active + `2` archived = `22` non-fork + `41` forks).
 - **Local Docs**: [AGENTS.md](./AGENTS.md) · [ARCHITECTURE.md](./ARCHITECTURE.md) · [REPOSITORIES.md](./REPOSITORIES.md)
 
 ## Global Architecture Spine
@@ -40,4 +40,4 @@ Dark Gravity is a Kubernetes-native **Autonomous Software Factory (CA/CD)** buil
 - Official MCP Crate: `lgcorzo.github.io/dark-gravity-mcp/`
 
 ## Do Not Misclassify
-Do **not** treat `lgcorzo` as a standalone bio repository — it is the GitHub organization-style profile entrypoint for the `64`-public-repo Dark Gravity Autonomous Software Factory.
+Do **not** treat `lgcorzo` as a standalone bio repository — it is the GitHub organization-style profile entrypoint for the `63`-public-repo Dark Gravity Autonomous Software Factory.

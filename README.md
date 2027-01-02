@@ -7,7 +7,7 @@
 [![Go](https://img.shields.io/badge/Go-1.22%2B-00ADD8?style=flat-square&logo=go&logoColor=white)](https://golang.org/)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-GitOps%20%7C%20FluxCD-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
 [![MLOps](https://img.shields.io/badge/MLOps-DVC%20%7C%20MLflow%20%7C%20Hydra-0194E2?style=flat-square)](https://github.com/lgcorzo/mlops-python-package)
-[![ISO Standards](https://img.shields.io/badge/Architecture-ISO%2042010%20%7C%2015289-2E7D32?style=flat-square)](https://github.com/lgcorzo/llmops-python-package)
+[![ISO Standards](https://img.shields.io/badge/Architecture-ISO%2042010%20Aligned-2E7D32?style=flat-square)](https://github.com/lgcorzo/llmops-python-package)
 [![SIMD Acceleration](https://img.shields.io/badge/Hardware%20SIMD-AVX--512%20%7C%20ARM64-FF6F00?style=flat-square)](https://github.com/lgcorzo/sha256-simd)
 
 ### **Industrial AI Architect | MLOps, LLMOps & Autonomous Agent Factories**
@@ -84,7 +84,7 @@ The control plane and governance spine. These components run inside Kubernetes a
 ### 2. 🚀 Owned Applications & Domain Standards
 First-party production packages and enterprise systems where the autonomous factory operates—executing missions, updating documentation, running test suites, and driving releases:
 - **[`mlops-python-package`](https://github.com/lgcorzo/mlops-python-package):** Enterprise MLOps standard featuring DVC data/model versioning, MLflow tracking, SHAP explainability, and automated CI test gates. Managed autonomously with strict OpenWiki documentation standards.
-- **[`llmops-python-package`](https://github.com/lgcorzo/llmops-python-package):** Domain-driven LLMOps platform adhering to ISO/IEC/IEEE 42010:2022 and 15289:2019 standards, featuring prompt evaluations, MCP tool registries, and auto-generated OpenWiki architecture wikis.
+- **[`llmops-python-package`](https://github.com/lgcorzo/llmops-python-package):** Domain-driven LLMOps platform structured per ISO/IEC/IEEE 42010:2022 and 15289:2019 (aligned with / informed by; no formal certification claimed), featuring prompt evaluations, MCP tool registries, and auto-generated OpenWiki architecture wikis.
 - **[`fastapi-autogen-team`](https://github.com/lgcorzo/fastapi-autogen-team):** High-throughput microservice in native Rust (Axum + Rig), exposing OpenAI-compatible streaming SSE endpoints for multi-agent squads (Planner, Searcher, QA).
 - **[`devops_job_shop_scheduling`](https://github.com/lgcorzo/devops_job_shop_scheduling):** Industrial operations research and genetic algorithm optimization for the Job Shop Scheduling Problem (JSP).
 - **[`cod_fish_classification_keras_model`](https://github.com/lgcorzo/cod_fish_classification_keras_model):** Industrial computer vision pipeline for conveyor-belt fish species classification (`HYSE`, `SEI`, `TORSK`, `LASK`) and length measurement at 2 units/sec using Faster R-CNN (VGG-16 / Keras).
@@ -126,7 +126,7 @@ To ensure autonomous agents cannot corrupt production services or leak credentia
 | [**`rust_CACD_autonomous_factory`**](https://github.com/lgcorzo/rust_CACD_autonomous_factory) | **Factory Core (Orchestrator)** | Autonomous CA/CD DAG, gVisor sandboxing & W3C-VC NHI | `Rust` `Hatchet` `gVisor` `Cargo` |
 | [**`speckit-superpowers-bridge`**](https://github.com/lgcorzo/speckit-superpowers-bridge) | **Factory Core (Governance)** | Spec-Driven Development handoff bridge (WHAT vs HOW) | `Shell` `PowerShell` `Spec-Kit` `Superpowers` |
 | [**`mlops-python-package`**](https://github.com/lgcorzo/mlops-python-package) | **Owned Application** | Industrial MLOps with DVC, MLflow tracking & SHAP gates | `Python` `DVC` `MLflow` `Hydra` `Poetry` |
-| [**`llmops-python-package`**](https://github.com/lgcorzo/llmops-python-package) | **Owned Application** | ISO 42010 OpenWiki docs, multi-agent evaluation & MCP | `Python` `AutoGen` `ISO-42010` `OpenWiki` |
+| [**`llmops-python-package`**](https://github.com/lgcorzo/llmops-python-package) | **Owned Application** | ISO 42010-aligned OpenWiki docs, multi-agent evaluation & MCP | `Python` `AutoGen` `ISO-42010` `OpenWiki` |
 | [**`fastapi-autogen-team`**](https://github.com/lgcorzo/fastapi-autogen-team) | **Owned Application** | Native Rust high-throughput microservice with streaming SSE | `Rust` `Axum` `Rig` `Docker` |
 | [**`devops_job_shop_scheduling`**](https://github.com/lgcorzo/devops_job_shop_scheduling) | **Owned Application** | Operations research & genetic algorithm heuristic optimization | `Python` `Operations-Research` `Optimization` |
 
